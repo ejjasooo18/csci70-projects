@@ -1,0 +1,23 @@
+% firmqry2.txt - Queries for Part 2 (load first with: [firm1]. [firm2].)
+% Authors: Keith Ayeras, Elijem Timothy Jaso, Dave Predigua
+% CSCI 70 Prolog Project: Firm World, Second Version
+%
+% For queries that list answers, press ; to see the next answer.
+
+% a. What is the status of proj3?
+status(proj3, S).
+
+% b. Who is the head of the marketing department?
+head(marketing, H).
+
+% c. Is the marketing department busy?
+busy(marketing), !.
+
+% d. Is the sales department busy?
+busy(sales).
+
+% e. Is jack efficient?
+efficient(jack).
+
+% f. Is martha efficient?
+efficient(martha), !.
